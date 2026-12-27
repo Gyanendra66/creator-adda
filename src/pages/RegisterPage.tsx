@@ -114,7 +114,7 @@ export default function RegisterPage() {
 
         <h1 className="mt-8 text-center font-display text-2xl font-bold">Create your account</h1>
         <p className="mt-2 text-center text-sm text-gray-500">
-          Join 12,000+ creators and brands — it's free
+          Join as a creator or a brand — it's free
         </p>
 
         {/* Role Selector */}

@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import Typewriter from "./Typewriter";
-import AnimatedCounter from "./AnimatedCounter";
 
 const HeroScene = lazy(() => import("./HeroScene"));
 
@@ -32,7 +31,7 @@ export default function Hero() {
           >
             <Sparkles size={14} className="text-neon-purple" />
             <span className="text-xs font-medium text-neon-purple">
-              #1 Marketplace for Content Creators
+              Demo Marketplace for Content Creators
             </span>
           </motion.div>
 
@@ -56,7 +55,7 @@ export default function Hero() {
             transition={{ delay: 0.55, duration: 0.6 }}
             className="mt-6 max-w-lg text-base leading-relaxed text-gray-400 sm:text-lg"
           >
-            The ultimate hub connecting videographers, editors, thumbnail
+            A marketplace connecting videographers, editors, thumbnail
             artists, and scriptwriters with brands that need them. Powered by
             creators, built for creators.
           </motion.p>
@@ -84,27 +83,6 @@ export default function Hero() {
             >
               Hire a Creator
             </Link>
-          </motion.div>
-
-          {/* Stats */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1, duration: 0.8 }}
-            className="mt-12 flex gap-8 sm:gap-12"
-          >
-            {[
-              { value: 12000, suffix: "+", label: "Creators" },
-              { value: 5000, suffix: "+", label: "Projects Done" },
-              { value: 98, suffix: "%", label: "Satisfaction" },
-            ].map((stat) => (
-              <div key={stat.label}>
-                <div className="font-display text-2xl font-bold text-white">
-                  <AnimatedCounter target={stat.value} suffix={stat.suffix} />
-                </div>
-                <div className="mt-0.5 text-xs text-gray-500">{stat.label}</div>
-              </div>
-            ))}
           </motion.div>
         </div>
 

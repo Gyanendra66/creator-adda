@@ -23,9 +23,7 @@ const AccountProfilePage = lazy(() => import("./pages/AccountProfilePage"));
 const AccountSettingsPage = lazy(() => import("./pages/AccountSettingsPage"));
 const PricingPage = lazy(() => import("./pages/PricingPage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
-const CareersPage = lazy(() => import("./pages/CareersPage"));
 const BlogPage = lazy(() => import("./pages/BlogPage"));
-const PressPage = lazy(() => import("./pages/PressPage"));
 const HelpCenterPage = lazy(() => import("./pages/HelpCenterPage"));
 const TrustSafetyPage = lazy(() => import("./pages/TrustSafetyPage"));
 const TermsPage = lazy(() => import("./pages/TermsPage"));
@@ -63,9 +61,7 @@ function AnimatedRoutes() {
         <Route path="/account/settings" element={routeElement(<AccountSettingsPage />)} />
         <Route path="/pricing" element={routeElement(<PricingPage />)} />
         <Route path="/about" element={routeElement(<AboutPage />)} />
-        <Route path="/careers" element={routeElement(<CareersPage />)} />
         <Route path="/blog" element={routeElement(<BlogPage />)} />
-        <Route path="/press" element={routeElement(<PressPage />)} />
         <Route path="/help" element={routeElement(<HelpCenterPage />)} />
         <Route path="/trust-safety" element={routeElement(<TrustSafetyPage />)} />
         <Route path="/terms" element={routeElement(<TermsPage />)} />
@@ -86,6 +82,9 @@ export default function App() {
         <div className="stars" />
         <Navbar />
         <AnimatedRoutes />
+        <p className="border-t border-dark-border px-4 py-3 text-center text-sm text-gray-400">
+          Demo project. Creators, reviews and prices are sample data. No real payments, escrow or identity checks take place.
+        </p>
         <Footer />
         <BackToTop />
       </div>

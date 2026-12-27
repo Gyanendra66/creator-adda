@@ -12,20 +12,12 @@ const posts = [
     featured: true,
   },
   {
-    title: "How Creator Adda Helped Me Quit My 9-to-5",
-    excerpt: "Priya, a thumbnail designer from Pune, shares her journey from corporate job to full-time freelancing on Creator Adda.",
-    category: "Success Stories",
-    date: "Mar 2, 2026",
-    readTime: "8 min read",
-    featured: true,
-  },
-  {
     title: "The Rise of Short-Form Content: What It Means for Creators",
     excerpt: "With Reels, Shorts, and TikTok dominating, short-form content creators are in higher demand than ever.",
     category: "Industry Trends",
     date: "Feb 28, 2026",
     readTime: "5 min read",
-    featured: false,
+    featured: true,
   },
   {
     title: "Pricing Your Creative Services: A Complete Guide",
@@ -33,14 +25,6 @@ const posts = [
     category: "Creator Tips",
     date: "Feb 24, 2026",
     readTime: "7 min read",
-    featured: false,
-  },
-  {
-    title: "New Feature: AI-Powered Portfolio Scoring",
-    excerpt: "We've launched portfolio scoring to help creators optimize their profiles and attract more clients.",
-    category: "Product Updates",
-    date: "Feb 20, 2026",
-    readTime: "3 min read",
     featured: false,
   },
   {
@@ -55,9 +39,7 @@ const posts = [
 
 const categoryColors: Record<string, string> = {
   "Creator Tips": "text-neon-cyan bg-neon-cyan/10",
-  "Success Stories": "text-neon-purple bg-neon-purple/10",
   "Industry Trends": "text-neon-orange bg-neon-orange/10",
-  "Product Updates": "text-green-400 bg-green-400/10",
 };
 
 export default function BlogPage() {

@@ -15,9 +15,7 @@ const footerColumns = [
     title: "Company",
     links: [
       { label: "About Us", href: "/about" },
-      { label: "Careers", href: "/careers" },
       { label: "Blog", href: "/blog" },
-      { label: "Press", href: "/press" },
     ],
   },
   {
@@ -54,7 +52,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-gray-500">
-              The ultimate freelance marketplace for social media content
+              A demo freelance marketplace for social media content
               creators.
             </p>
           </div>

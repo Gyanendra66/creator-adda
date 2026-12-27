@@ -6,19 +6,18 @@ import type { LucideIcon } from "lucide-react";
 interface Category {
   icon: LucideIcon;
   label: string;
-  count: string;
   color: string;
   glow: string;
   href: string;
 }
 
 const categories: Category[] = [
-  { icon: Video, label: "Videographers", count: "3,200+", color: "text-neon-purple", glow: "group-hover:shadow-neon-purple/20", href: "/creators?category=videography" },
-  { icon: Film, label: "Video Editors", count: "4,100+", color: "text-neon-cyan", glow: "group-hover:shadow-neon-cyan/20", href: "/creators?category=video-editing" },
-  { icon: ImageIcon, label: "Thumbnail Artists", count: "1,800+", color: "text-neon-orange", glow: "group-hover:shadow-neon-orange/20", href: "/creators?category=thumbnail-design" },
-  { icon: PenTool, label: "Scriptwriters", count: "2,500+", color: "text-neon-pink", glow: "group-hover:shadow-neon-pink/20", href: "/creators?category=scriptwriting" },
-  { icon: Camera, label: "Cinematographers", count: "900+", color: "text-neon-cyan", glow: "group-hover:shadow-neon-cyan/20", href: "/creators?category=cinematography" },
-  { icon: Mic, label: "Voiceover Artists", count: "1,400+", color: "text-neon-purple", glow: "group-hover:shadow-neon-purple/20", href: "/creators?category=voiceover" },
+  { icon: Video, label: "Videographers", color: "text-neon-purple", glow: "group-hover:shadow-neon-purple/20", href: "/creators?category=videography" },
+  { icon: Film, label: "Video Editors", color: "text-neon-cyan", glow: "group-hover:shadow-neon-cyan/20", href: "/creators?category=video-editing" },
+  { icon: ImageIcon, label: "Thumbnail Artists", color: "text-neon-orange", glow: "group-hover:shadow-neon-orange/20", href: "/creators?category=thumbnail-design" },
+  { icon: PenTool, label: "Scriptwriters", color: "text-neon-pink", glow: "group-hover:shadow-neon-pink/20", href: "/creators?category=scriptwriting" },
+  { icon: Camera, label: "Cinematographers", color: "text-neon-cyan", glow: "group-hover:shadow-neon-cyan/20", href: "/creators?category=cinematography" },
+  { icon: Mic, label: "Voiceover Artists", color: "text-neon-purple", glow: "group-hover:shadow-neon-purple/20", href: "/creators?category=voiceover" },
 ];
 
 const container = {
@@ -81,7 +80,6 @@ export default function Categories() {
                   </div>
                   <div className="flex-1">
                     <h3 className="text-lg font-semibold text-white">{cat.label}</h3>
-                    <p className="mt-0.5 text-sm text-gray-500">{cat.count} creators</p>
                   </div>
                   <span className="text-gray-600 transition-colors group-hover:text-white">
                     →

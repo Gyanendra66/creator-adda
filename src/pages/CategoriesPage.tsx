@@ -22,7 +22,6 @@ interface Category {
   icon: LucideIcon;
   label: string;
   slug: string;
-  count: string;
   description: string;
   color: string;
   gradient: string;
@@ -33,7 +32,6 @@ const categories: Category[] = [
     icon: Video,
     label: "Videographers",
     slug: "videographers",
-    count: "3,200+",
     description: "Professional video shoots for brands, events, products, and social media content.",
     color: "text-neon-purple",
     gradient: "from-neon-purple to-neon-pink",
@@ -42,7 +40,6 @@ const categories: Category[] = [
     icon: Film,
     label: "Video Editors",
     slug: "video-editors",
-    count: "4,100+",
     description: "Post-production editing, color grading, transitions, and cinematic cuts.",
     color: "text-neon-cyan",
     gradient: "from-neon-cyan to-neon-purple",
@@ -51,7 +48,6 @@ const categories: Category[] = [
     icon: ImageIcon,
     label: "Thumbnail Artists",
     slug: "thumbnail-artists",
-    count: "1,800+",
     description: "Eye-catching YouTube & social media thumbnails that boost click-through rates.",
     color: "text-neon-orange",
     gradient: "from-neon-orange to-neon-pink",
@@ -60,7 +56,6 @@ const categories: Category[] = [
     icon: PenTool,
     label: "Scriptwriters",
     slug: "scriptwriters",
-    count: "2,500+",
     description: "Engaging scripts for YouTube videos, short films, ads, and podcasts.",
     color: "text-neon-pink",
     gradient: "from-neon-pink to-neon-purple",
@@ -69,7 +64,6 @@ const categories: Category[] = [
     icon: Camera,
     label: "Cinematographers",
     slug: "cinematographers",
-    count: "900+",
     description: "Cinematic storytelling with professional camera work and lighting.",
     color: "text-neon-cyan",
     gradient: "from-neon-cyan to-neon-orange",
@@ -78,7 +72,6 @@ const categories: Category[] = [
     icon: Mic,
     label: "Voiceover Artists",
     slug: "voiceover-artists",
-    count: "1,400+",
     description: "Professional voiceovers for videos, ads, audiobooks, and IVR systems.",
     color: "text-neon-purple",
     gradient: "from-neon-purple to-neon-cyan",
@@ -87,7 +80,6 @@ const categories: Category[] = [
     icon: Monitor,
     label: "Live Streamers",
     slug: "live-streamers",
-    count: "750+",
     description: "Multi-camera live streaming setups for events, gaming, and webinars.",
     color: "text-neon-orange",
     gradient: "from-neon-orange to-neon-cyan",
@@ -96,7 +88,6 @@ const categories: Category[] = [
     icon: Megaphone,
     label: "Social Media Managers",
     slug: "social-media-managers",
-    count: "2,100+",
     description: "End-to-end social media strategy, scheduling, growth, and analytics.",
     color: "text-neon-pink",
     gradient: "from-neon-pink to-neon-orange",
@@ -105,7 +96,6 @@ const categories: Category[] = [
     icon: Palette,
     label: "Graphic Designers",
     slug: "graphic-designers",
-    count: "3,600+",
     description: "Channel art, banners, overlays, logos, and brand identity design.",
     color: "text-neon-purple",
     gradient: "from-neon-purple to-neon-orange",
@@ -114,7 +104,6 @@ const categories: Category[] = [
     icon: Wand2,
     label: "Motion Graphics",
     slug: "motion-graphics",
-    count: "1,300+",
     description: "Animated intros, outros, lower thirds, and kinetic typography.",
     color: "text-neon-cyan",
     gradient: "from-neon-cyan to-neon-pink",
@@ -123,7 +112,6 @@ const categories: Category[] = [
     icon: Music,
     label: "Music Producers",
     slug: "music-producers",
-    count: "980+",
     description: "Custom background music, jingles, sound effects, and audio mixing.",
     color: "text-neon-orange",
     gradient: "from-neon-orange to-neon-purple",
@@ -132,7 +120,6 @@ const categories: Category[] = [
     icon: BookOpen,
     label: "Content Strategists",
     slug: "content-strategists",
-    count: "1,600+",
     description: "Content calendars, audience research, SEO-driven video strategy.",
     color: "text-neon-pink",
     gradient: "from-neon-pink to-neon-cyan",
@@ -227,10 +214,7 @@ export default function CategoriesPage() {
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-500">
                     {cat.description}
                   </p>
-                  <div className="mt-4 flex items-center justify-between border-t border-dark-border pt-3">
-                    <span className={`text-xs font-semibold ${cat.color}`}>
-                      {cat.count} creators
-                    </span>
+                  <div className="mt-4 flex items-center justify-end border-t border-dark-border pt-3">
                     <span className="text-xs text-gray-600 transition-colors group-hover:text-white">
                       Explore →
                     </span>

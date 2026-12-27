@@ -5,7 +5,7 @@
 <h1 align="center">Creator Adda</h1>
 
 <p align="center">
-  <strong>India's Premier Marketplace for Creative Professionals</strong>
+  <strong>Demo marketplace for creative professionals, built with React, TypeScript and Firebase</strong>
 </p>
 
 <p align="center">
@@ -22,40 +22,34 @@
 
 ## 🎬 About
 
-**Creator Adda** is a full-featured marketplace platform that connects creative professionals — videographers, video editors, thumbnail artists, scriptwriters, cinematographers, and voiceover artists — with brands and clients looking to hire top talent.
+**Creator Adda** is a demo marketplace where creative professionals, such as video editors, thumbnail artists and scriptwriters, can show their work and clients can post jobs.
 
-Whether you're a creator looking for your next gig or a brand searching for the perfect creative partner, Creator Adda makes it seamless.
+**What works:** sign-up and login with Firebase Auth, profile editing, and posting and browsing jobs stored in Firestore.
 
-### 📊 Platform Highlights
-
-- **12,000+** registered creators
-- **5,000+** completed projects
-- **98%** client satisfaction rate
-- **6** creator categories
+**What is sample data:** the creator profiles, ratings, reviews and prices. There are no real payments, escrow, identity checks or messaging.
 
 ---
 
 ## ✨ Features
 
 ### For Creators
-- **Profile & Portfolio** — Showcase your skills, set your rates (starting from ₹800), and display your ratings
-- **Job Discovery** — Browse and apply to posted jobs across creative categories
-- **Real-time Collaboration** — Chat, share files, and track project milestones
+- **Profile & Portfolio** — Add your skills, rates and portfolio details
+- **Job Discovery** — Browse posted jobs across creative categories
 
 ### For Clients & Brands
 - **Post Jobs** — Describe your project and find the right creative talent
 - **Browse Creators** — Filter by category, rating, price, and availability
-- **Search** — Powerful search across all creators and services
+- **Search** — Search across creators and jobs
 
 ### Platform Features
 - **🔐 Authentication** — Sign up with Email, Google, or GitHub
-- **🎨 Stunning Dark Theme** — Neon-accented UI with purple, cyan, and orange highlights
+- **🎨 Dark Theme** — Neon-accented UI with purple, cyan, and orange highlights
 - **🎥 3D Interactive Hero** — WebGL-powered floating camera model with mouse tracking
-- **⚡ Blazing Fast** — Code-split routes with lazy loading for optimal performance
-- **📱 Fully Responsive** — Works beautifully on desktop, tablet, and mobile
+- **⚡ Code Splitting** — Routes load only when needed
+- **📱 Fully Responsive** — Works on desktop, tablet and mobile
 - **🎞️ Smooth Animations** — Page transitions, scroll animations, and micro-interactions powered by Framer Motion
 - **🔝 Scroll Progress** — Visual scroll indicator and back-to-top button
-- **✨ Cursor Glow** — Custom cursor glow effect for an immersive experience
+- **✨ Cursor Glow** — Custom cursor glow effect
 
 ---
 
@@ -130,7 +124,6 @@ creator-adda/
 ├── public/                  # Static assets
 ├── src/
 │   ├── components/          # Reusable UI components
-│   │   ├── AnimatedCounter.tsx    # Animated number counters
 │   │   ├── BackToTop.tsx          # Back-to-top floating button
 │   │   ├── BrandMarquee.tsx       # Scrolling creative tools marquee
 │   │   ├── Categories.tsx         # Creator category cards
@@ -163,9 +156,7 @@ creator-adda/
 │   │   ├── AccountSettingsPage.tsx  # Account settings
 │   │   ├── PricingPage.tsx        # Pricing plans
 │   │   ├── AboutPage.tsx          # About us
-│   │   ├── CareersPage.tsx        # Careers
 │   │   ├── BlogPage.tsx           # Blog
-│   │   ├── PressPage.tsx          # Press/media
 │   │   ├── HelpCenterPage.tsx     # Help & support
 │   │   ├── TrustSafetyPage.tsx    # Trust & safety
 │   │   ├── TermsPage.tsx          # Terms of service
@@ -201,9 +192,7 @@ creator-adda/
 | `/account/settings` | Settings | Account settings |
 | `/pricing` | Pricing | View pricing plans |
 | `/about` | About | About Creator Adda |
-| `/careers` | Careers | Job openings at Creator Adda |
 | `/blog` | Blog | Latest articles and updates |
-| `/press` | Press | Press releases and media |
 | `/help` | Help Center | FAQs and support |
 | `/trust-safety` | Trust & Safety | Safety guidelines |
 | `/terms` | Terms | Terms of service |
@@ -242,19 +231,6 @@ This project is configured for **Firebase Hosting**.
    ```
 
    This will build the project and deploy it to Firebase Hosting in one command.
-
----
-
-## 🎨 Creator Categories
-
-| Category | Creators |
-|----------|----------|
-| 🎬 Videographers | 3,200+ |
-| ✂️ Video Editors | 4,100+ |
-| 🖼️ Thumbnail Artists | 1,800+ |
-| ✍️ Scriptwriters | 2,500+ |
-| 🎥 Cinematographers | 900+ |
-| 🎙️ Voiceover Artists | 1,400+ |
 
 ---
 
